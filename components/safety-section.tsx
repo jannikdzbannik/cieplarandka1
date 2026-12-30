@@ -5,22 +5,22 @@ const features = [
   {
     icon: ShieldCheck,
     title: 'Weryfikacja profili',
-    desc: 'Każdy profil jest sprawdzany przez nasz zespół – brak fałszywych kont',
+    desc: 'Każde konto przechodzi kontrolę naszego zespołu – koniec z fałszywymi profilami',
   },
   {
     icon: Lock,
     title: 'Pełna dyskrecja',
-    desc: 'Twoje dane są bezpieczne – nie udostępniamy informacji osobom trzecim',
+    desc: 'Twoje dane pozostają bezpieczne – nikomu trzeciemu nic nie udostępniamy',
   },
   {
     icon: CreditCard,
     title: 'Bezpieczne płatności',
-    desc: 'Szyfrowane połączenia SSL i bezpieczne metody płatności',
+    desc: 'Połączenia szyfrowane SSL i sprawdzone metody płatności',
   },
   {
     icon: Clock,
     title: 'Moderacja 24/7',
-    desc: 'Nasz zespół pilnuje bezpieczeństwa przez całą dobę',
+    desc: 'Nasz zespół czuwa nad bezpieczeństwem przez całą dobę',
   },
 ]
 
@@ -33,7 +33,7 @@ export function SafetySection() {
             Twoje <span className="text-primary">bezpieczeństwo</span> to priorytet
           </h2>
           <p className="mx-auto mt-3 max-w-md text-pretty text-muted-foreground">
-            Dbamy o Twoją prywatność i bezpieczeństwo na każdym kroku
+            Troszczymy się o Twoją prywatność i bezpieczeństwo na każdym etapie
           </p>
         </div>
 
@@ -52,11 +52,11 @@ export function SafetySection() {
         </div>
 
         <p className="mt-12 text-center text-sm font-medium text-primary">
-          100% bezpieczne i zweryfikowane
+          W 100% bezpiecznie i na zweryfikowanych profilach
         </p>
 
         <div className="mt-6 flex justify-center">
-          <CtaLink size="lg">Zarejestruj się bezpiecznie</CtaLink>
+          <CtaLink size="lg">Rejestruj się bezpiecznie</CtaLink>
         </div>
       </div>
     </section>

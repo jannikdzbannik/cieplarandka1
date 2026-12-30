@@ -21,8 +21,9 @@ export function HeroSection() {
             <span className="text-primary">wyjątkowego dziś!</span>
           </h1>
           <p className="mt-5 max-w-md text-pretty leading-relaxed text-muted-foreground">
-            Dołącz do tysięcy osób szukających ostrych spotkań bez zobowiązań.
-            Zarejestruj się i poznaj kogoś wyjątkowego już dziś!
+            Wgraj się do tysięcy osób, które szukają pikantnych spotkań bez
+            żadnych zobowiązań. Załóż konto i dziś poznaj kogoś naprawdę
+            wyjątkowego!
           </p>
           <div className="mt-8">
             <CtaLink size="lg">

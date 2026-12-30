@@ -2,15 +2,15 @@ import { Users, TrendingUp, Clock, Check } from 'lucide-react'
 import { CtaLink } from '@/components/cta-link'
 
 const stats = [
-  { icon: Users, label: 'Teraz online', value: '1255', sub: 'aktywnych użytkowników' },
-  { icon: TrendingUp, label: 'Nowi członkowie', value: '+23', sub: 'w ostatniej godzinie' },
-  { icon: Clock, label: 'Ostatnia aktywność', value: 'Karolina, 42', sub: 'przed chwilą' },
+  { icon: Users, label: 'Teraz online', value: '1255', sub: 'osób aktywnych' },
+  { icon: TrendingUp, label: 'Nowi członkowie', value: '+23', sub: 'przez ostatnią godzinę' },
+  { icon: Clock, label: 'Ostatnia aktywność', value: 'Karolina, 42', sub: 'chwilę temu' },
 ]
 
 const perks = [
-  '100% bezpłatna rejestracja',
-  'Prywatność chroniona',
-  'Setki par każdego tygodnia',
+  'Rejestracja w pełni bezpłatna',
+  'Twoja prywatność pod ochroną',
+  'Setki par co tydzień',
 ]
 
 export function StatsSection() {
@@ -47,7 +47,7 @@ export function StatsSection() {
       </div>
 
       <div className="mt-10 flex justify-center">
-        <CtaLink size="lg">Poznaj kogoś do zabawy</CtaLink>
+        <CtaLink size="lg">Znajdź kogoś do zabawy</CtaLink>
       </div>
     </section>
   )

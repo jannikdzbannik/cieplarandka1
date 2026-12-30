@@ -3,9 +3,9 @@ import { CtaLink } from '@/components/cta-link'
 import { Logo } from '@/components/logo'
 
 const perks = [
-  { icon: Heart, label: '100% bezpłatne' },
+  { icon: Heart, label: 'Całkowicie bezpłatne' },
   { icon: ShieldCheck, label: 'Bezpieczne' },
-  { icon: EyeOff, label: 'Dyskretne' },
+  { icon: EyeOff, label: 'Z pełną dyskrecją' },
 ]
 
 export function FinalCta() {
@@ -24,8 +24,8 @@ export function FinalCta() {
           Na co jeszcze <span className="text-primary">czekasz?</span>
         </h2>
         <p className="mx-auto mt-4 max-w-lg text-pretty leading-relaxed text-muted-foreground">
-          Dołącz do naszej społeczności już dziś i umów się na spotkanie w Twojej
-          okolicy!
+          Wgraj się do naszej społeczności już dziś i spotkaj się z kimś w
+          pobliżu!
         </p>
 
         <div className="mt-8 flex justify-center">
@@ -52,7 +52,7 @@ export function FinalCta() {
             <Logo />
           </div>
           <p className="mt-4 text-xs text-muted-foreground">
-            © {new Date().getFullYear()} CieplaRandka. Wszelkie prawa zastrzeżone.
+            © {new Date().getFullYear()} MokryNumerek. Wszelkie prawa zastrzeżone.
           </p>
         </div>
       </div>

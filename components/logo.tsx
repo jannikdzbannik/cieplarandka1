@@ -13,12 +13,12 @@ export function Logo({
     <span className={cn('inline-flex items-center gap-2', className)}>
       <img
         src="/images/logo.png"
-        alt="CieplaRandka logo"
+        alt="MokryNumerek logo"
         className={cn('h-7 w-7 object-contain', imgClassName)}
       />
       {showText && (
         <span className="text-xl font-bold tracking-tight">
-          Ciepla<span className="text-primary">Randka</span>
+          Mokry<span className="text-primary">Numerek</span>
         </span>
       )}
     </span>

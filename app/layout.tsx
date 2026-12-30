@@ -14,9 +14,9 @@ const geistMono = Geist_Mono({
 })
 
 export const metadata: Metadata = {
-  title: 'CieplaRandka – Poznaj kogoś wyjątkowego dziś',
+  title: 'MokryNumerek – Poznaj kogoś wyjątkowego dziś',
   description:
-    'Dołącz do tysięcy osób szukających spotkań bez zobowiązań. Zarejestruj się i poznaj kogoś wyjątkowego już dziś!',
+    'Wgraj się do grona tysięcy osób szukających spotkań bez zobowiązań. Załóż konto i poznaj kogoś wyjątkowego już dziś!',
   generator: 'v0.app',
 }
 

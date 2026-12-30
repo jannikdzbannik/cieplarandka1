@@ -5,17 +5,17 @@ const steps = [
   {
     icon: UserPlus,
     title: 'Zarejestruj się',
-    desc: 'Stwórz profil w 30 sekund – to całkowicie darmowe i anonimowe',
+    desc: 'Załóż profil w pół minuty – w pełni bezpłatnie i anonimowo',
   },
   {
     icon: Search,
     title: 'Przeglądaj profile',
-    desc: 'Znajdź atrakcyjne osoby w Twojej okolicy – setki nowych profili codziennie',
+    desc: 'Odnajdź atrakcyjne osoby w pobliżu – codziennie setki nowych twarzy',
   },
   {
     icon: Heart,
     title: 'Umów spotkanie',
-    desc: 'Napisz wiadomość do osoby, która Ci się spodobała i umów się na randkę',
+    desc: 'Wyślij wiadomość tej, która przyciągnęła Twoją uwagę, i ustalcie randkę',
   },
 ]
 
@@ -28,7 +28,7 @@ export function HowItWorks() {
           Jak to <span className="text-primary">działa?</span>
         </h2>
         <p className="mx-auto mt-3 max-w-md text-pretty text-muted-foreground">
-          Trzy proste kroki dzielą Cię od poznania kogoś wyjątkowego
+          Od poznania kogoś wyjątkowego dzielą Cię zaledwie trzy proste kroki
         </p>
       </div>
 
@@ -52,7 +52,7 @@ export function HowItWorks() {
       </div>
 
       <div className="mt-12 flex justify-center">
-        <CtaLink size="lg">Zacznij już teraz – za darmo!</CtaLink>
+        <CtaLink size="lg">Rozpocznij teraz – bezpłatnie!</CtaLink>
       </div>
     </section>
   )

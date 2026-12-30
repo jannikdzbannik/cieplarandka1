@@ -13,21 +13,21 @@ type Review = {
 const reviews: Review[] = [
   {
     title: 'Nie spodziewałem się',
-    body: 'Po kilku tygodniach korzystania poznałem wspaniałą osobę z którą do dziś spotykam się na nocne spotkania.',
+    body: 'Po paru tygodniach korzystania trafiłem na fantastyczną osobę, z którą do dziś spotykam się po zmroku.',
     avatar: '/images/avatar-1.png',
     handle: '@tomek323',
     rating: 5,
   },
   {
     title: 'Warto spróbować',
-    body: 'Założyłem z ciekawości bo szczerze to nie wierzyłem ale nie mogę się uwolnić od wiadomości.',
+    body: 'Założyłem konto z ciekawości, bo szczerze mówiąc nie wierzyłem, a teraz nie nadążam z odpowiadaniem na wiadomości.',
     avatar: '/images/avatar-2.png',
     handle: '@piotr_m92',
     rating: 4,
   },
   {
     title: 'Profesjonalny serwis',
-    body: 'Brak fejków to najważniejsze.',
+    body: 'Zero fejków – to dla mnie najważniejsze.',
     avatar: '/images/avatar-3.png',
     handle: '@marek_krakow',
     rating: 5,
@@ -79,10 +79,10 @@ export function TestimonialsSection() {
     <section className="mx-auto max-w-6xl px-4 py-20 sm:px-6">
       <div className="text-center">
         <p className="text-xs font-semibold uppercase tracking-[0.2em] text-primary">
-          Opinie
+          Opinie o nas
         </p>
         <h2 className="mt-2 text-3xl font-bold sm:text-4xl">
-          Co mówią <span className="text-primary">użytkownicy?</span>
+          Co mówią <span className="text-primary">członkowie?</span>
         </h2>
       </div>
 
@@ -98,7 +98,7 @@ export function TestimonialsSection() {
 
       <div className="mt-12 flex justify-center">
         <CtaLink variant="ghost" size="lg">
-          Umów się już teraz
+          Umów randkę już dziś
         </CtaLink>
       </div>
     </section>

@@ -81,7 +81,7 @@ function ProfileCard({ profile }: { profile: Profile }) {
           {profile.name}, {profile.age}
         </h3>
         <p className="mt-1 text-sm text-muted-foreground">
-          Czego szuka: {profile.looking}
+          Szuka: {profile.looking}
         </p>
         <p className="mt-2 inline-flex items-center gap-1.5 text-sm">
           <span
@@ -105,7 +105,7 @@ export function ProfilesSection() {
         <div className="text-center">
           <p className="text-2xl text-primary">•••</p>
           <h2 className="mt-2 text-3xl font-bold sm:text-4xl">
-            Poznaj osoby w <span className="text-primary">Twojej okolicy</span>
+            Poznaj osoby <span className="text-primary">w okolicy</span>
           </h2>
         </div>
 
@@ -121,7 +121,7 @@ export function ProfilesSection() {
 
         <div className="mt-12 flex justify-center">
           <CtaLink variant="ghost" size="lg">
-            Zobacz więcej profili
+            Więcej profili
           </CtaLink>
         </div>
       </div>
