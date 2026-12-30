@@ -1,0 +1,13 @@
+:HL["/_next/static/chunks/0l8fq48gnva55.css","style"]
+:HL["/_next/static/media/797e433ab948586e-s.p.0r6juujl39pe6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/caa3a2e1cccd8315-s.p.0wgildi0cnwt9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/images/logo.png","image"]
+:HL["/images/hero.webp","image"]
+:HL["/images/oliwia.webp","image"]
+:HL["/images/karolina.webp","image"]
+:HL["/images/avatar-1.png","image"]
+:HL["/images/avatar-2.png","image"]
+:HL["/images/cta.webp","image"]
+:HL["/images/magdalena.webp","image"]
+:HL["/images/avatar-3.png","image"]
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}},"staleTime":300,"buildId":"j2cXsPSigWcbtLMuQ-lxE"}
